@@ -1,0 +1,51 @@
+{
+  "services": [
+    {
+      "id": "checkout-api",
+      "name": "Checkout API",
+      "owner_team": "Platform Engineering",
+      "regulated": false,
+      "tier": 1,
+      "dependencies": ["payment-gateway", "orders-db", "fraud-check"],
+      "cmdb_freshness_days": 3
+    },
+    {
+      "id": "payment-gateway",
+      "name": "Payment Gateway",
+      "owner_team": "Payments Team",
+      "regulated": true,
+      "regulation": "PCI-DSS",
+      "tier": 1,
+      "dependencies": ["orders-db"],
+      "cmdb_freshness_days": 1
+    },
+    {
+      "id": "orders-db",
+      "name": "Orders Database",
+      "owner_team": "Database Performance",
+      "regulated": false,
+      "tier": 1,
+      "dependencies": [],
+      "cmdb_freshness_days": 5
+    },
+    {
+      "id": "fraud-check",
+      "name": "Fraud Check Service",
+      "owner_team": "Security Engineering",
+      "regulated": true,
+      "regulation": "DORA",
+      "tier": 1,
+      "dependencies": ["orders-db", "checkout-api"],
+      "cmdb_freshness_days": 90
+    },
+    {
+      "id": "internal-wiki",
+      "name": "Internal Wiki",
+      "owner_team": "IT Operations",
+      "regulated": false,
+      "tier": 3,
+      "dependencies": [],
+      "cmdb_freshness_days": 30
+    }
+  ]
+}

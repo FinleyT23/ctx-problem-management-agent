@@ -1,0 +1,85 @@
+{
+  "tickets": [
+    {
+      "id": "TKT-4401",
+      "title": "Checkout page spinning forever, can't complete purchase",
+      "created_at": "2026-05-10T14:35:00Z",
+      "status": "resolved",
+      "linked_incident": "INC-9904",
+      "resolved_by": "alice.chen",
+      "tags": ["checkout", "timeout", "purchase", "mobile"]
+    },
+    {
+      "id": "TKT-4402",
+      "title": "Getting error when trying to buy — page hangs",
+      "created_at": "2026-05-10T14:38:00Z",
+      "status": "resolved",
+      "linked_incident": "INC-9904",
+      "resolved_by": "alice.chen",
+      "tags": ["checkout", "hang", "purchase", "error"]
+    },
+    {
+      "id": "TKT-4403",
+      "title": "Mobile checkout broken — 504 error showing",
+      "created_at": "2026-05-10T14:50:00Z",
+      "status": "resolved",
+      "linked_incident": "INC-9904",
+      "resolved_by": "alice.chen",
+      "tags": ["504", "mobile", "checkout", "error"]
+    },
+    {
+      "id": "TKT-4404",
+      "title": "Payment won't go through — checkout API down?",
+      "created_at": "2026-05-10T15:00:00Z",
+      "status": "resolved",
+      "linked_incident": "INC-9904",
+      "resolved_by": "alice.chen",
+      "tags": ["payment", "checkout-api", "down", "purchase"]
+    },
+    {
+      "id": "TKT-4312",
+      "title": "Slow checkout during spring sale — took 3 minutes",
+      "created_at": "2026-04-02T10:20:00Z",
+      "status": "resolved",
+      "linked_incident": "INC-9850",
+      "resolved_by": "alice.chen",
+      "tags": ["slow", "checkout", "spring-sale", "latency"]
+    },
+    {
+      "id": "TKT-4313",
+      "title": "Timeout error at payment step during flash sale",
+      "created_at": "2026-04-02T10:25:00Z",
+      "status": "resolved",
+      "linked_incident": "INC-9850",
+      "resolved_by": "alice.chen",
+      "tags": ["timeout", "payment", "flash-sale", "error"]
+    },
+    {
+      "id": "TKT-4200",
+      "title": "Database error — orders not saving correctly",
+      "created_at": "2026-02-18T08:05:00Z",
+      "status": "resolved",
+      "linked_incident": "INC-9771",
+      "resolved_by": "bob.martinez",
+      "tags": ["database", "orders", "save-failure", "sql"]
+    },
+    {
+      "id": "TKT-4201",
+      "title": "Table 001 not properly appending new records",
+      "created_at": "2026-02-18T08:10:00Z",
+      "status": "resolved",
+      "linked_incident": "INC-9771",
+      "resolved_by": "bob.martinez",
+      "tags": ["orders-db", "append-failure", "sql", "records"]
+    },
+    {
+      "id": "TKT-4900",
+      "title": "Wiki page broken this morning",
+      "created_at": "2026-05-11T09:02:00Z",
+      "status": "resolved",
+      "linked_incident": "INC-9923",
+      "resolved_by": "carlos.diaz",
+      "tags": ["wiki", "broken", "500"]
+    }
+  ]
+}

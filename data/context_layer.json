@@ -1,0 +1,54 @@
+{
+  "context_clusters": [
+    {
+      "cluster_id": "CC-001",
+      "name": "Checkout Latency / Timeout",
+      "tags": [
+        "504", "gateway-timeout", "latency", "checkout", "timeout",
+        "slow", "hang", "spinning", "purchase", "checkout-api",
+        "high-concurrency", "flash-sale", "spring-sale", "mobile"
+      ],
+      "weight": 1.0
+    },
+    {
+      "cluster_id": "CC-002",
+      "name": "Database / SQL Integrity",
+      "tags": [
+        "sql-deadlock", "deadlock", "orders-db", "database", "sql",
+        "append-failure", "save-failure", "records", "index",
+        "connection-pool", "table", "locking"
+      ],
+      "weight": 1.0
+    },
+    {
+      "cluster_id": "CC-003",
+      "name": "Payment Processing Failure",
+      "tags": [
+        "payment", "payment-gateway", "purchase", "transaction",
+        "declined", "fraud-check", "authorization"
+      ],
+      "weight": 0.9
+    },
+    {
+      "cluster_id": "CC-004",
+      "name": "Deploy / Rollback",
+      "tags": [
+        "deploy", "rollback", "bad-deploy", "unresponsive", "pod",
+        "restart", "release", "version"
+      ],
+      "weight": 0.85
+    },
+    {
+      "cluster_id": "CC-005",
+      "name": "CMDB / Dependency Data Quality",
+      "tags": [
+        "stale-data", "cmdb", "dependency", "freshness", "stale",
+        "unknown", "dependency-chain"
+      ],
+      "weight": 0.8
+    }
+  ],
+  "stale_cmdb_threshold_days": 30,
+  "correlation_confidence_threshold": 0.30,
+  "recurrence_window_days": 180
+}

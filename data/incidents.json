@@ -1,0 +1,113 @@
+{
+  "incidents": [
+    {
+      "id": "INC-9904",
+      "title": "Checkout API returning 504 Gateway Timeout",
+      "status": "resolved",
+      "severity": "critical",
+      "created_at": "2026-05-10T14:32:00Z",
+      "resolved_at": "2026-05-10T17:45:00Z",
+      "affected_services": [
+        "checkout-api",
+        "payment-gateway",
+        "orders-db"
+      ],
+      "affected_users": 4200,
+      "resolved_by": "alice.chen",
+      "resolution_notes": "Restarted checkout-api pods; identified SQL deadlock on Orders table during high-concurrency writes.",
+      "tags": [
+        "504",
+        "gateway-timeout",
+        "sql-deadlock",
+        "checkout",
+        "latency"
+      ]
+    },
+    {
+      "id": "INC-9850",
+      "title": "Payment gateway latency spike during flash sale",
+      "status": "resolved",
+      "severity": "high",
+      "created_at": "2026-04-02T10:15:00Z",
+      "resolved_at": "2026-04-02T12:30:00Z",
+      "affected_services": [
+        "checkout-api",
+        "payment-gateway"
+      ],
+      "affected_users": 1800,
+      "resolved_by": "alice.chen",
+      "resolution_notes": "DB connection pool exhausted. Increased pool size as temporary fix.",
+      "tags": [
+        "latency",
+        "payment",
+        "timeout",
+        "checkout",
+        "high-concurrency"
+      ]
+    },
+    {
+      "id": "INC-9771",
+      "title": "Orders failing to append new records \u2014 Table deadlock",
+      "status": "resolved",
+      "severity": "high",
+      "created_at": "2026-02-18T08:00:00Z",
+      "resolved_at": "2026-02-18T09:45:00Z",
+      "affected_services": [
+        "orders-db",
+        "checkout-api"
+      ],
+      "affected_users": 950,
+      "resolved_by": "bob.martinez",
+      "resolution_notes": "Added missing index on Orders.created_at. Deadlock resolved.",
+      "tags": [
+        "sql-deadlock",
+        "orders-db",
+        "append-failure",
+        "index",
+        "database"
+      ]
+    },
+    {
+      "id": "INC-9923",
+      "title": "Internal wiki page returning 500 error",
+      "status": "resolved",
+      "severity": "low",
+      "created_at": "2026-05-11T09:00:00Z",
+      "resolved_at": "2026-05-11T09:20:00Z",
+      "affected_services": [
+        "internal-wiki"
+      ],
+      "affected_users": 12,
+      "resolved_by": "carlos.diaz",
+      "resolution_notes": "Expired session token. Cleared cache.",
+      "tags": [
+        "500",
+        "wiki",
+        "session",
+        "cache"
+      ]
+    },
+    {
+      "id": "INC-9801",
+      "title": "Fraud-check service unresponsive after deploy",
+      "status": "resolved",
+      "severity": "critical",
+      "created_at": "2026-03-05T16:00:00Z",
+      "resolved_at": "2026-03-05T18:15:00Z",
+      "affected_services": [
+        "fraud-check",
+        "checkout-api"
+      ],
+      "affected_users": 3100,
+      "resolved_by": "alice.chen",
+      "resolution_notes": "Rolled back bad deploy. Root cause unknown \u2014 stale CMDB data prevented dependency tracing.",
+      "tags": [
+        "fraud-check",
+        "deploy",
+        "unresponsive",
+        "rollback",
+        "checkout"
+      ]
+    }
+  ]
+}
